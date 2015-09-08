@@ -8,4 +8,6 @@ Collaborators: Timothy Yong, Jonathan Risinger
 * [Architecture](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
 * [Learning Resources](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
 * [Tools](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
-* [Dev Environment](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
+* [Setting up your dev environment](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
+* [How to test](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
+* [How to push code to the drone](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
