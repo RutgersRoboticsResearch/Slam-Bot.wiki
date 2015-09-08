@@ -3,3 +3,6 @@
 * gstreamer (Multimedia)
 * OpenCV (Computer Vision)
 * Armadillo (C++ Linear Algebra)
+
+## Hardware
+* TODO
