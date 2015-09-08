@@ -1,6 +1,6 @@
 Welcome to the Slam-Bot wiki!
 
-//TODO: Tim/Jon add the other collabs
+//TODO: Tim/Jon add the other collabs  
 Collaborators: Timothy Yong, Jonathan Risinger
 
 ## Quickstart!
