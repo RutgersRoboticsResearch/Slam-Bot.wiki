@@ -15,3 +15,5 @@
 * [Probabilistic Robotics](https://mitpress.mit.edu/books/probabilistic-robotics) (Book)
 * [Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu/) (Book)
 * [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/) (Book)
+
+Message Eric Song if you need a PDF of a book!
