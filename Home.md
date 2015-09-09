@@ -5,7 +5,7 @@ Collaborators: Timothy Yong, Jonathan Risinger
 
 ## General
 ##### Purpose
-* To get BK
+* To get BK //TODO: add an actual purpose
 
 ##### Goals
 * Octocopter autonomously picks up balls from a field
