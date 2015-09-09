@@ -3,6 +3,17 @@ Welcome to the Slam-Bot wiki!
 //TODO: Tim/Jon add the other collabs  
 Collaborators: Timothy Yong, Jonathan Risinger
 
+## General
+##### Purpose
+* To get BK
+
+##### Goals
+* Octocopter autonomously picks up balls from a field
+
+##### Deadlines
+* Prototype: October 31st
+* Final Deadline: December 1st (tentative)
+
 ## Quickstart!
 * [Technology](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
 * [Architecture](https://github.com/RutgersRoboticsResearch/Slam-Bot/wiki)
